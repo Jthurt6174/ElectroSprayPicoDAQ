@@ -1,0 +1,6 @@
+.\.venv\Scripts\Activate.ps1
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned -Force
+.\.venv\Scripts\Activate.ps1
+
+.\.venv\Scripts\python.exe main.py
